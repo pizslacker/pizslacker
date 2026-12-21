@@ -26,6 +26,13 @@
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
+### 📂 C & Systems Experiments
+
+| Program | Description | Key Concepts |
+| :--- | :--- | :--- |
+| **`epochalypse`** | Demonstrates the Y2K38 (`time_t`) 32-bit signed integer overflow (`2147483647` -> `-2147483648`). | `time.h`, Epoch rollover, `-m32` vs `-m64` |
+| **`var-bit-print`** | Inspects exact bit widths of C data types, pointers, and `time_t` across 32-bit and 64-bit targets. | `limits.h`, `CHAR_BIT`, `sizeof`, LP64 ABI |
+
 ## 🚀 Featured Projects
 
 ### 🌟 [SectorZero-64](https://github.com/pizslacker/SectorZero-64)
