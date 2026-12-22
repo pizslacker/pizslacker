@@ -21,7 +21,7 @@
 ### 🛠️ Languages & Tools
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![ASM](https://img.shields.io/badge/ASM-CC0000?style=for-the-badge&logo=assembly&logoColor=black)
+![ASM](https://img.shields.io/badge/ASM-0000CC?style=for-the-badge&logo=assembly&logoColor=black)
 ![GCC](https://img.shields.io/badge/GCC-FFCF00?style=for-the-badge&logo=gnu&logoColor=black)
 ![GNU Make](https://img.shields.io/badge/GNU%20Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
