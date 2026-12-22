@@ -6,17 +6,17 @@
 ## 🛠️ Tech Stack & Systems
 
 - **Languages:** C, C++17, Rust, Go, ~~Zig~~, Python, Bash, Lua, x86/ARM Assembly
-- **Systems & Kernel:** Linux (Slackware, Debian, Fedora, Ubuntu, Mint), `x86_64` Long Mode, `PAE` Paging, POSIX Multithreading
+- **System & Kernel:** Linux `x86_64` Long Mode, `PAE` Paging, POSIX Multithreading
 - **Graphics & Audio:** Raylib, SDL2, Pygame, Custom GLSL Shaders, Procedural Audio
 - **Security & Ops:** SIEM Monitoring, Incident Response, Automation & Networking
 
 ### 🐧 Linux Distributions
 
-![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
 ![Slackware](https://img.shields.io/badge/Slackware-1357B4?style=for-the-badge&logo=slackware&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&logoColor=white)
 ![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
 
 ### 🛠️ Languages & Tools
 
