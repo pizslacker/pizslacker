@@ -34,6 +34,7 @@
 | **[`epochalypse`](https://github.com/pizslacker/epochalypse)** | Demonstrates the Y2K38 (`time_t`) 32-bit signed integer overflow (`2147483647` -> `-2147483648`). | `time.h`, Epoch rollover, `-m32` vs `-m64` |
 | **[`var-bit-print`](https://github.com/pizslacker/var-bit-print)** | Inspects exact bit widths of C data types, pointers, and `time_t` across 32-bit and 64-bit targets. | `limits.h`, `CHAR_BIT`, `sizeof`, LP64 ABI |
 | **[`ted`](https://github.com/pizslacker/ted)** | Zero-Dependency Terminal Text Editor written in C99 using raw termios input and ANSI escape sequences. | ANSI escape sequences, TERMIOS |
+| **[`hexED`](https://github.com/pizslacker/hexed)** | Zero-Dependency Terminal Hex Editor written in strict C99 (-Wall -Wextra -pedantic). | hex, boot sectors, raw block device inspection |
 
 ## 🚀 Featured Projects
 
