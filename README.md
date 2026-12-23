@@ -5,7 +5,7 @@
 
 ## 🛠️ Tech Stack & Systems
 
-- **Languages:** C, C++17, Rust, Go, ~~Zig~~, Python, Bash, Lua, x86/ARM Assembly
+- **Languages:** C, C++20, Rust, Go, ~~Zig~~, Python, Bash, Lua, x86/ARM Assembly
 - **System & Kernel:** Linux `x86_64` Long Mode, `PAE` Paging, POSIX Multithreading
 - **Graphics & Audio:** Raylib, SDL2, Pygame, Custom GLSL Shaders, Procedural Audio
 - **Security & Ops:** SIEM Monitoring, Incident Response, Automation & Networking
