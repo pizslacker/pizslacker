@@ -15,7 +15,7 @@
 ![Debian](https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&logoColor=white)
 ![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Arch](https://img.shields.io/badge/Arch-1357B4?style=for-the-badge&logo=arch&logoColor=white)
+![Arch](https://img.shields.io/badge/Arch-1357B4?style=for-the-badge&logo=archlinux&logoColor=white)
 ![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
 
 ### 🛠️ Languages & Tools
