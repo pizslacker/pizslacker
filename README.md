@@ -23,7 +23,7 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-A42E2B?style=for-the-badge&logo=Rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-135700?style=for-the-badge&logo=Go&logoColor=white)
+![Go](https://img.shields.io/badge/Go-FF6994?style=for-the-badge&logo=Go&logoColor=white)
 ![ASM](https://img.shields.io/badge/ASM-0000CC?style=for-the-badge&logo=ASM&logoColor=black)
 ![GCC](https://img.shields.io/badge/GCC-FFCF00?style=for-the-badge&logo=gnu&logoColor=black)
 ![GNU Make](https://img.shields.io/badge/GNU%20Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
