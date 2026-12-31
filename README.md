@@ -5,7 +5,7 @@
 
 ## 🛠️ Tech Stack & Systems
 
-- **System & Kernel:** Linux `x86_64` Long Mode, `PAE` Paging, POSIX Multithreading
+- **System & Kernel:** Linux `x86_64` Long Mode, `PAE` Paging, POSIX Multithreading, init-systems
 - **Graphics & Audio:** Raylib, SDL2, Pygame, Custom GLSL Shaders, Procedural Audio
 - **Security & Ops:** SIEM Monitoring, Incident Response, Automation & Networking
 
